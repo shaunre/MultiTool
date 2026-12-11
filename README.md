@@ -137,8 +137,15 @@ You could use a similar setup with other games or applications that benefit from
 - AutoHotkey v1.1 (only if using the raw script)
 - `buttons.txt` in the same folder as MultiTool
 
+## Limitations
+
+GTA 6 can only receive dpad input so quickly. Roughly 150ms between button presses. Any faster and a button press can get missed. 100ms is the hard cutoff. 150ms is the sweet spot. Personally, I think trying to go a little faster isn't worth it, but you might like 120ms. 
+Don't forget you can edit the delay within the advanced navigation menu. Right click a button to edit, click advanced navigation, and the delay field is at the bottom. You can also edit the buttons.txt with notepad++ and bulk edit.
+Another limitation: my own coding skills. While every feature and function is deliberately made by myself, I did vibe-code much of the scripting, so I just wanted to be transparent about that.
+
 ## Download
 
 https://github.com/shaunre/MultiTool/releases/tag/Automation
 
 I hope you find this useful, whether it's for GTA 6 or something else entirely!
+
