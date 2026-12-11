@@ -1,5 +1,5 @@
 
-# MultiTool - Macro Button & QuickSelect Utility
+# MultiTool - Macro Button & Hotkey Utility for Half Life Alyx, GTA 6, and more
 
 A lightweight AutoHotkey macro tool originally developed for Half-Life: Alyx, now adapted to work with Chiaki-ng and GTA 6's cheat input system.
 
@@ -9,9 +9,9 @@ GTA 6's cheat code entry system can be pretty cumbersome. On top of being quite 
 
 To me, this makes being able to enter cheats quickly essential, without having to repeatedly navigate through the same button combinations.
 
-That's why I adapted my old Half-Life: Alyx MultiTool macro button program to work with Chiaki-ng, allowing you to quickly send cheat inputs to GTA 6.
+That's why I adapted my old Half-Life: Alyx MultiTool macro button program to work with Chiaki-ng, allowing you to quickly send inputs to GTA 6. 
 
-MultiTool is a lightweight AutoHotkey script that lets you create customizable macro buttons, assign individual hotkeys, or organize your favorite macros into a QuickSelect List that can be navigated using a shared hotkey.
+MultiTool is a lightweight AutoHotkey script that lets you create customizable macro buttons, assign individual hotkeys, or organize your favorite macros into a QuickSelect List that can be activated using a shared hotkey.
 
 While the current setup is geared toward GTA 6, the tool can be useful for much more than just cheat codes.
 
@@ -115,9 +115,8 @@ This is particularly useful if you want to bind the shared activation hotkey to 
 
 ## Example: Using MultiTool in VR
 
-Although I originally developed MultiTool for Half-Life: Alyx, some of its features are particularly useful for VR gaming.
 
-For example, I use Advanced OVR Settings to bind its Shortcut Key 1 (Ctrl + Shift + M) to the A button on my left controller.
+I use Advanced OVR Settings to bind its Shortcut Key 1 (Ctrl + Shift + M) to the A button on my left controller.
 
 I then use a Bluetooth foot pedal that sends Up and Down keystrokes to navigate the QuickSelect List.
 
