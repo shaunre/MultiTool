@@ -1,0 +1,34 @@
+||Max Ammo [hotkey=!a] [nav=Down;Up;Right;Down;Left;Left;Up;Up;Down;Left] [navdelay=125]
+
+||Body Armor [hotkey=!b] [nav=Down;Up;Left;Up;Up;Up;Up;Up;Down;Down] [navdelay=150]
+||Repair Vehicle [hotkey=!v] [nav=Right;Down;Down;Right;Down;Right;Right;Down] [navdelay=150]
+||Infinite Focus [hotkey=!n] [nav=Down;Up;Up;Down;Up;Down;Up;Down;Up;Right] [navdelay=150]
+
+||Attack Force [hotkey=!d] [nav=Down;Up;Left;Left;Right;Down;Down;Up;Down] [navdelay=150]
+|Vehicle Force [hotkey=!j] [nav=Down;Up;Left;Left;Right;Down;Left;Up;Down] [navdelay=150]
+||Exploding Balls [hotkey=!e] [nav=Down;Up;Left;Left;Right;Down;Down;Up;Right] [navdelay=150]
+|Add $250,000 [nav=Up;Right;Down;Left;Up;Left;Down;Right] [navdelay=150]
+
+|Cycle Weather [nav=Down;Right;Up;Down;Right;Up;Right;backspace] [navdelay=150]
+
+
+|Spawn Boat [nav=Left;Up;Right;Down;Left;Down;Up;Up] [navdelay=150]
+[hotkey settings]
+SendSelected=F1
+CenterMenu=^!`
+NavigateUp=PgUp
+NavigateDown=PgDn
+TargetWindow=chiaki-ng
+SendTilde=1
+ConsoleKey=Up
+ConsoleKeyDelay=150
+CommandInput=Manual typing
+CloseConsoleWithEsc=0
+CloseConsoleKey=Escape
+AdditionalSendEnabled=1
+AdditionalSendText=23
+HoldAdditionalKeys=1
+ScrollWheel=0
+DisableVoiceover=0
+LastX=1132
+LastY=356
