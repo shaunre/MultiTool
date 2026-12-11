@@ -3,6 +3,10 @@
 
 A lightweight AutoHotkey macro tool originally developed for Half-Life: Alyx, now adapted to work with Chiaki-ng and GTA 6's cheat input system.
 
+![Multi-tool screenshot](https://raw.githubusercontent.com/shaunre/MultiTool/main/multitool1.jpg)
+
+
+
 ## Why I made this
 
 GTA 6's cheat code entry system can be pretty cumbersome. On top of being quite restrictive, with some cheats locked behind story completion and additional achievements, it also prevents certain cheats from being stacked together, such as Infinite Focus and Infinite Ammo.
