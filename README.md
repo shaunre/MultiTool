@@ -1,2 +1,141 @@
-# MultiTool
-Shortcut Macros for your games. Even works with GTA 6 through Chiaki-ng
+
+# MultiTool - Macro Button & QuickSelect Utility
+
+A lightweight AutoHotkey macro tool originally developed for Half-Life: Alyx, now adapted to work with Chiaki-ng and GTA 6's cheat input system.
+
+## Why I made this
+
+GTA 6's cheat code entry system can be pretty cumbersome. On top of being quite restrictive, with some cheats locked behind story completion and additional achievements, it also prevents certain cheats from being stacked together, such as Infinite Focus and Infinite Ammo.
+
+To me, this makes being able to enter cheats quickly essential, without having to repeatedly navigate through the same button combinations.
+
+That's why I adapted my old Half-Life: Alyx MultiTool macro button program to work with Chiaki-ng, allowing you to quickly send cheat inputs to GTA 6.
+
+MultiTool is a lightweight AutoHotkey script that lets you create customizable macro buttons, assign individual hotkeys, or organize your favorite macros into a QuickSelect List that can be navigated using a shared hotkey.
+
+While the current setup is geared toward GTA 6, the tool can be useful for much more than just cheat codes.
+
+## Features
+
+- **Custom macro buttons:** Create and configure buttons containing simple commands or more advanced navigation sequences.
+- **Individual hotkeys:** Assign a dedicated hotkey to any macro button.
+- **QuickSelect List:** Add your favorite macros to a navigable list that uses a single shared hotkey.
+- **Flexible input methods:** Use mouse clicks, individual hotkeys, or a combination of both.
+- **Advanced navigation editor:** Record input sequences as you type them or enter each step individually.
+- **Customizable controls:** Configure navigation keys, activation hotkeys, and other options.
+
+## Installation
+
+There are two ways to use MultiTool:
+
+### Option 1: Compiled EXE (easiest)
+
+Download and run the compiled EXE. No AutoHotkey installation is necessary.
+
+### Option 2: Raw AutoHotkey script
+
+If you want to inspect or modify the script, install [AutoHotkey v1.1](https://www.autohotkey.com/) and run the `.ahk` file directly.
+
+**Important:** This script uses AutoHotkey v1, not v2.
+
+### Buttons.txt
+
+MultiTool requires a text file named `buttons.txt` in the same folder as the application.
+
+You can use the included `buttons.txt`, which already contains a collection of GTA 6 cheats, or create a blank text file with that name and build your own collection.
+
+## Chiaki-ng Setup
+
+Before using MultiTool with GTA 6, there's one important setting to change in Chiaki-ng:
+
+1. Open Chiaki-ng.
+2. Navigate to **Settings → Controllers**.
+3. Turn **D-pad Touch Emulation OFF**.
+
+This setting must be disabled even if you intend to enter cheats manually rather than using the macro buttons.
+
+If you've customized your controller key mappings, make sure:
+- L1 is mapped to `2`.
+- R1 is mapped to `3`.
+- Dpad is assigned to arrow keys, Up, Down, Left, Right
+
+If you haven't modified any of your key bindings within chiaki, then you should be good to go. 
+
+## Basic Usage
+
+### Sending a macro
+
+A regular left-click on any macro button will send its input sequence to Chiaki-ng.
+
+You can also assign individual hotkeys to buttons if you prefer activating them without using the mouse.
+
+### Editing a macro
+
+Right-click any existing macro button to open its editor.
+
+From there, you can:
+- Assign a command or advanced navigation (or both).
+- Change the button's name.
+- Add the macro to the QuickSelect List.
+- Assign an alternate command for toggle mode
+- Assign an individual hotkey.
+
+Most of those are optional. The only thing it really needs is name and something to do, whether it's a command or advanced navigation.
+
+### Creating a new macro
+
+1. Click the large **+** button on the main menu.
+2. This opens the button editor.
+3. Click **Advanced Navigation** near the top of the editor.
+4. In the Advanced Navigation window, click the large circular button to begin recording.
+5. A Save/Cancel prompt will appear.
+6. Enter the desired cheat or input sequence using your keyboard's arrow keys.
+7. Click Save when finished.
+
+The editor will then display an individual field for each recorded step, allowing you to review or modify the sequence.
+
+Once you're happy with the sequence, save it in the navigation editor.
+
+Back in the button editor, give your macro a name and optionally assign it an individual hotkey or add it to the QuickSelect List.
+
+## Using the QuickSelect List
+
+The QuickSelect List is useful if you want the convenience of hotkeys without having to remember a different hotkey for every macro.
+
+Instead of assigning a unique hotkey to every button, you can add your favorite macros to the QuickSelect List. You then use a single shared hotkey to activate whichever macro is currently selected.
+
+The basic workflow is:
+
+1. Navigate the list using your configured Up and Down keys.
+2. Windows voice feedback announces the currently selected macro (if enabled).
+3. A tooltip also displays the selected macro's name.
+4. Press the shared activation hotkey to send the selected macro.
+
+This is particularly useful if you want to bind the shared activation hotkey to a controller button.
+
+## Example: Using MultiTool in VR
+
+Although I originally developed MultiTool for Half-Life: Alyx, some of its features are particularly useful for VR gaming.
+
+For example, I use Advanced OVR Settings to bind its Shortcut Key 1 (Ctrl + Shift + M) to the A button on my left controller.
+
+I then use a Bluetooth foot pedal that sends Up and Down keystrokes to navigate the QuickSelect List.
+
+As I navigate, MultiTool announces the name of the selected macro through Windows system audio.
+
+This means I can switch between macros and activate them using my controller and foot pedal, without having to pause the game or take off my headset.
+
+You could use a similar setup with other games or applications that benefit from quickly selecting and sending different input sequences.
+
+## Requirements
+
+- Windows
+- Chiaki-ng (for the GTA 6 setup)
+- AutoHotkey v1.1 (only if using the raw script)
+- `buttons.txt` in the same folder as MultiTool
+
+## Download
+
+[GitHub repository]()
+
+I hope you find this useful, whether it's for GTA 6 or something else entirely!
