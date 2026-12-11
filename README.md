@@ -135,6 +135,6 @@ You could use a similar setup with other games or applications that benefit from
 
 ## Download
 
-[[GitHub repository]()](https://github.com/shaunre/MultiTool/releases/tag/Automation)
+https://github.com/shaunre/MultiTool/releases/tag/Automation
 
 I hope you find this useful, whether it's for GTA 6 or something else entirely!
