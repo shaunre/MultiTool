@@ -24,6 +24,7 @@ While the current setup is geared toward GTA 6, the tool can be useful for much 
 - **Custom macro buttons:** Create and configure buttons containing simple commands or more advanced navigation sequences.
 - **Individual hotkeys:** Assign a dedicated hotkey to any macro button.
 - **QuickSelect List:** Add your favorite macros to a navigable list that uses a single shared hotkey.
+- **Button Grouping:** Chain together buttons with grouping. Activating the parent button will run each child button in order. 
 - **Flexible input methods:** Use mouse clicks, individual hotkeys, or a combination of both.
 - **Advanced navigation editor:** Record input sequences as you type them or enter each step individually.
 - **Customizable controls:** Configure navigation keys, activation hotkeys, and other options.
@@ -116,6 +117,15 @@ The basic workflow is:
 4. Press the shared activation hotkey to send the selected macro.
 
 This is particularly useful if you want to bind the shared activation hotkey to a controller button.
+
+
+## Using Button Grouping
+
+This is intended for activating multiple macros with a single press. If you have commands or cheats you tend to activate together (e.g. God mode, super sprint, super jump) You can simply right click which button you want to be the parent button, go down to the button grouping dropdown list, and select a group. 
+Save, and then for each button you want to add to the group, do the same thing. Right click the button to open the editor, go down to button grouping, and then select the same group, and save. Those buttons will be moved into the group. Right click the button for the group and a menu of all the buttons in that 
+group will pop out. From there you can individually activate the child buttons if you want. 
+
+
 
 ## Example: Using MultiTool in VR
 
