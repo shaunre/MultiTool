@@ -68,6 +68,26 @@ If you haven't modified any of your key bindings within chiaki, then you should 
 
 ## Basic Usage
 
+### Global Settings
+
+ Global settings are the "settings" button at the top of the menu, next to the help button. 
+If you use the included buttons.txt, you shouldn't need to modify the settings.
+
+The "Target window" is the name of the window you want to send cheats to, in this case "Chiaki-ng" if your Chiaki-ng program is called something else, you may need to edit the target window. You don't need to include the full name of the window, but keep in mind it is case sensitive.
+You _can_ leave the target window field blank, and the macro will send to the last active program (not including the tool). This is useful if your macros are intended to be used between several programs. 
+
+"Center menu" is if you have the program minimized or out of view and want to open it to the center of your window. 
+It uses the active window rather than the target window in case say you want the menu to pop up on another monitor, rather than say your game. Default hotkey is ctrl+alt+tilde.
+
+"Send console key before command" means each time you activate a macro, it will send that key first. In this case for GTA 6, it sends the up key first, which opens your phone.
+"Additional send" is similar, but allows for more than one key, and also the option to hold the keys during navigation. For GTA 6, the field contains "23" which means hold keys 2 and 3 during navigation, then release when navigation is finished. 
+"Close console after send" isn't enabled, but you can enable it to send backspace which will close out of your phone after the cheat is activated. 
+Send input method is for games that require console commands be typed out rather than pasted. Ideally, you can just paste the command, but some games don't recognize it, so you use simulated typing. This does not matter for GTA 6, but generally it's safer to set it to simulated typing. 
+
+The Quick select options are for having multiple macros share the same hotkey. So for example you may want to put your favorite cheats in that list. Navigate the list in game using page up and page down keys, and a voiceover will say which macro is selected. Use F1 to activate the selection. 
+Personally. I like to put my favorite vehicle cheats in there
+
+
 ### Sending a macro
 
 A regular left-click on any macro button will send its input sequence to Chiaki-ng.
