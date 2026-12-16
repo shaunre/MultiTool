@@ -4,7 +4,7 @@
 A lightweight AutoHotkey macro tool originally developed for Half-Life: Alyx, now adapted to work with Chiaki-ng and GTA 6's cheat input system.
 
 ![Multi-tool screenshot](https://raw.githubusercontent.com/shaunre/MultiTool/main/multitool1.jpg)
-
+Short demo: https://youtube.com/shorts/hNwJpNBnUa8
 
 
 ## Why I made this
