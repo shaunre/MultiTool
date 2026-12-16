@@ -109,6 +109,9 @@ Most of those are optional. The only thing it really needs is name and something
 
 ### Creating a new macro
 
+![Quick Guide](https://raw.githubusercontent.com/shaunre/MultiTool/main/Quick_Guide_Add_button.jpg)
+
+
 1. Click the large **+** button on the main menu.
 2. This opens the button editor.
 3. Click **Advanced Navigation** near the top of the editor.
