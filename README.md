@@ -149,9 +149,14 @@ You could use a similar setup with other games or applications that benefit from
 
 ## Limitations
 
-GTA 6 can only receive dpad input so quickly. Roughly 150ms between button presses. Any faster and a button press can get missed. 100ms is the hard cutoff. 150ms is the sweet spot. Personally, I think trying to go a little faster isn't worth it, but you might like 120ms. 
+GTA 6 can only receive dpad input so quickly. Roughly 150ms between button presses. Any faster and a button press can get missed. 100ms is the hard cutoff. 150ms is the sweet spot, which is what things are set to by default. Personally, I think trying to go a little faster isn't worth it, but you might like 120ms. 
 Don't forget you can edit the delay within the advanced navigation menu. Right click a button to edit, click advanced navigation, and the delay field is at the bottom. You can also edit the buttons.txt with notepad++ and bulk edit.
 Another limitation: my own coding skills. While every feature and function is deliberately made by myself, I did vibe-code much of the scripting, so I just wanted to be transparent about that.
+
+Another thing I noticed, while the macros enter the cheat successfully most of the time, the times it fails are typically due to there being an active animation or something in game preventing you from taking out your phone. For example, if you're on the verge of dying and begin to enter a vehicle, you'll need to wait
+until you sit down and the animation settles before activating the macro. Otherwise, you'll see your weapon wheel open. Wait for the weapon wheel to close (don't try to spam buttons) and then try the macro again. 
+Otherwise, it works very consistently, and even when you're under pretty heavy fire. My player has been under such heavy fire that it doesn't even look like they took out the phone, yet it still activates. Though sometimes, heavy fire can still interrupt things enough, so just be ready to try the macro again.
+Also with spamming buttons, don't try to spam the macro. Wait until you hear the cheat activation in game before activating another macro. You can be a little early, but generally, just wait until one cheat activates before doing another. 
 
 ## Download
 
